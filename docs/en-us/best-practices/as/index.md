@@ -18,6 +18,7 @@ This section contains the following best practices:
 
 * [Deploy Alarm Policy](alarm_policy.md) - Introduces how to use Terraform to automatically deploy alarm policies, including the creation of VPC network, security groups, key pairs, AS configuration, AS group, SMN topic, CES alarm rules, and alarm policies.
 * [Deploy Bandwidth Policy](bandwidth_policy.md) - Introduces how to use Terraform to automatically deploy a bandwidth policy, including the creation of a shared bandwidth, a CES alarm rule, and an AS bandwidth policy.
+* [Deploy Planned Task](plan_task.md) - Introduces how to use Terraform to automatically deploy a planned task, including the creation of VPC network, subnet, security group, key pair, scaling configuration, scaling group, and the scheduled policy of the planned task.
 * [Deploy Scaling Configuration](scaling_configuration.md) - Introduces how to use Terraform to automatically deploy a scaling configuration, including the creation of security groups, key pairs, and scaling configuration.
 * [Deploy Scaling Group](scaling_group.md) - Introduces how to use Terraform to automatically deploy a scaling group, including querying availability zones, instance flavors, and images, as well as creating security groups, key pairs, AS configuration, VPC network, and scaling group.
 
