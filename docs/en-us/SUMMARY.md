@@ -33,6 +33,7 @@
     * [Deploy Planned Task](best-practices/as/plan_task.md)
     * [Deploy Scaling Configuration](best-practices/as/scaling_configuration.md)
     * [Deploy Scaling Group](best-practices/as/scaling_group.md)
+    * [Deploy Scaling Notification](best-practices/as/scaling_notification.md)
   * [ASM](best-practices/asm/)
     * [Introduction](best-practices/asm/index.md)
     * [Deploy Basic Mesh](best-practices/asm/basic.md)
