@@ -33,6 +33,7 @@
     * [部署计划任务](best-practices/as/plan_task.md)
     * [部署伸缩配置](best-practices/as/scaling_configuration.md)
     * [部署弹性伸缩组](best-practices/as/scaling_group.md)
+    * [部署伸缩通知](best-practices/as/scaling_notification.md)
   * [ASM](best-practices/asm/)
     * [简介](best-practices/asm/index.md)
     * [部署基础网格](best-practices/asm/basic.md)

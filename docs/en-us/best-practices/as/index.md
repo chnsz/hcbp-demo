@@ -21,6 +21,7 @@ This section contains the following best practices:
 * [Deploy Planned Task](plan_task.md) - Introduces how to use Terraform to automatically deploy a planned task, including the creation of VPC network, subnet, security group, key pair, scaling configuration, scaling group, and the scheduled policy of the planned task.
 * [Deploy Scaling Configuration](scaling_configuration.md) - Introduces how to use Terraform to automatically deploy a scaling configuration, including the creation of security groups, key pairs, and scaling configuration.
 * [Deploy Scaling Group](scaling_group.md) - Introduces how to use Terraform to automatically deploy a scaling group, including querying availability zones, instance flavors, and images, as well as creating security groups, key pairs, AS configuration, VPC network, and scaling group.
+* [Deploy Scaling Notification](scaling_notification.md) - Introduces how to use Terraform to automatically deploy a scaling notification, including the creation of VPC network, subnet, security group, key pair, SMN topic, AS configuration, AS group, and scaling notification.
 
 ## Reference Materials
 
